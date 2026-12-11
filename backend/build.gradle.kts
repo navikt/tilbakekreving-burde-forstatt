@@ -1,9 +1,9 @@
-val ktorVersion = "3.6.0"
-val logbackVersion = "1.6.5"
-val jacksonVersion = "3.2.4"
+val ktorVersion = "3.6.2"
+val logbackVersion = "1.6.8"
+val jacksonVersion = "3.3.0"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     application
     id("com.gradleup.shadow") version "9.6.1"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
@@ -31,9 +31,9 @@ dependencies {
     implementation("io.ktor:ktor-server-content-negotiation:$ktorVersion")
     implementation("io.ktor:ktor-server-core:$ktorVersion")
     implementation("com.ibm.mq:com.ibm.mq.jakarta.client:10.0.1.0")
-    implementation("org.messaginghub:pooled-jms:3.2.5")
+    implementation("org.messaginghub:pooled-jms:3.2.6")
     implementation("javax.xml.bind:jaxb-api:2.4.0-b180830.0359")
-    implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.5")
+    implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.6")
     implementation("ch.qos.logback:logback-classic:$logbackVersion")
     implementation("tools.jackson.core:jackson-databind:$jacksonVersion")
     implementation("tools.jackson.module:jackson-module-kotlin:$jacksonVersion")
@@ -44,9 +44,9 @@ dependencies {
     implementation("org.apache.kafka:kafka-clients:4.4.0")
 
     implementation("com.zaxxer:HikariCP:7.1.0")
-    implementation("org.postgresql:postgresql:42.7.14")
-    implementation("org.flywaydb:flyway-core:13.11.1")
-    implementation("org.flywaydb:flyway-database-postgresql:13.11.1")
+    implementation("org.postgresql:postgresql:42.7.15")
+    implementation("org.flywaydb:flyway-core:13.13.0")
+    implementation("org.flywaydb:flyway-database-postgresql:13.13.0")
 
     testImplementation(kotlin("test-junit5"))
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
