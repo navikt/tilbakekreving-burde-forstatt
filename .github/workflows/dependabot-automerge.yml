@@ -1,0 +1,39 @@
+name: Automerge Dependabot PRs
+
+on:
+  schedule:
+    - cron: "0 9 * * 1-5"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: dependabot-automerge
+  cancel-in-progress: false
+
+jobs:
+  automerge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Create GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.CLIENT_ID }}
+          private-key: ${{ secrets.PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-workflows: write
+          permission-checks: read
+          permission-statuses: read
+
+      - name: Automerge Dependabot PRs
+        uses: navikt/automerge-dependabot@434c06dd970b2ff10de176a1eb50cab0614afe3f # v1.9.0
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          semver-filter: "patch,minor"
+          merge-method: "merge"
+          auto-approve: "true"
+          update-branch-before-merge: "true"
+          required-labels: "javascript,frontend,github_actions"
