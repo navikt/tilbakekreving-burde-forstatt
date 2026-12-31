@@ -21,12 +21,12 @@
     ]
   },
   "dependencies": {
-    "@hookform/resolvers": "7.0.29",
+    "@hookform/resolvers": "7.0.36",
     "@navikt/aksel-icons": "8.24.0",
     "@navikt/ds-css": "8.24.0",
     "@navikt/ds-react": "8.24.0",
-    "@tanstack/react-query": "5.108.10",
-    "@tanstack/react-query-devtools": "5.108.10",
+    "@tanstack/react-query": "5.109.0",
+    "@tanstack/react-query-devtools": "5.109.0",
     "date-fns": "4.4.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
