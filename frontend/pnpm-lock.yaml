@@ -14,8 +14,8 @@ importers:
   .:
     dependencies:
       '@hookform/resolvers':
-        specifier: 7.0.29
-        version: 7.0.29(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        specifier: 7.0.36
+        version: 7.0.36(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@navikt/aksel-icons':
         specifier: 8.24.0
         version: 8.24.0
@@ -26,11 +26,11 @@ importers:
         specifier: 8.24.0
         version: 8.24.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query':
-        specifier: 5.108.10
-        version: 5.108.10(@types/react@19.3.4)(react@19.3.1)
+        specifier: 5.109.0
+        version: 5.109.0(@types/react@19.3.4)(react@19.3.1)
       '@tanstack/react-query-devtools':
-        specifier: 5.108.10
-        version: 5.108.10(@tanstack/react-query@5.108.10(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
+        specifier: 5.109.0
+        version: 5.109.0(@tanstack/react-query@5.109.0(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
       date-fns:
         specifier: 4.4.0
         version: 4.4.0
@@ -244,8 +244,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@hookform/resolvers@7.0.29':
-    resolution: {integrity: sha512-KEN4TeWiDHMLP/cQpMFgzV5RtR2zbzanbhQJufNsB9Dmp/RlgfEt4Jr6y/T+TpZniV3ovsScsEBzOzhI0VIH7w==}
+  '@hookform/resolvers@7.0.36':
+    resolution: {integrity: sha512-pxVFHFneEeFDUxwtQ564JAk0yqB0y5y1RmNX7EMW6f8gqriGd48lO7nsk1IyDWGSCqA23ZAs2KiS9QJs190J1g==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -645,24 +645,24 @@ packages:
     resolution: {integrity: sha512-DIpUSOhPfQ7u/qfUi/Wgm0wBO56MyBYXGvnlI0NcauDRPqdBUlAZZjW2Dxm92m+k1UWVhKw8YJ4f47+75Aujyw==}
     engines: {node: '>=20'}
 
-  '@tanstack/query-core@5.108.10':
-    resolution: {integrity: sha512-/zvNRtTcdAwooC1zwUYbKBGS+/hEb2cBDqYK7fNjVIa4MiNlURN6LL4Eagb3ZQexJoIGcgSq8j2rW4SyFMFGEg==}
+  '@tanstack/query-core@5.109.0':
+    resolution: {integrity: sha512-D4HU6uqb2+PQfew0sr2nPJNrN3r10DNohrrlRoqaPXu8UznIt0VlIpfVRAlihfnmt3J0clIc/inD5qja5c2Weg==}
 
-  '@tanstack/query-devtools@5.108.10':
-    resolution: {integrity: sha512-FO1fpuyWgv1obzFkr6QOSNLt67roSBANLyAqLEQJ6LYSBVTe6dIIA31V1Kee0nnYQ/J+dDhl9j6TJH/o4hZ1Dg==}
+  '@tanstack/query-devtools@5.109.0':
+    resolution: {integrity: sha512-AUbTv4lO05pMOM1To6JqVxwx5Zp0BbWnFwvTSk+dlRjMASrdok8ZQJAFlfBqmcRZDuxWjih9mE9835IeOjiOCw==}
 
-  '@tanstack/react-query-devtools@5.108.10':
-    resolution: {integrity: sha512-4R0YZmbxBhOrbf9wyiGiR45qSnHGACvmLXT0XRtSARKkkci1rBn5jzHTsO72Js5Wb/2elQupeeninUPnYixU4Q==}
+  '@tanstack/react-query-devtools@5.109.0':
+    resolution: {integrity: sha512-rZWuEE4fLYPCuaXtgs6AXsnyq3Pqc7wiwsRSfSbYkvmXMdp3TdB7OtMcryLFS1ML0/tDQn4D/HyDnC49KxqD0Q==}
     peerDependencies:
-      '@tanstack/react-query': ^5.108.10
+      '@tanstack/react-query': ^5.109.0
       '@types/react': ^18 || ^19
       react: ^18 || ^19
     peerDependenciesMeta:
       '@types/react':
         optional: true
 
-  '@tanstack/react-query@5.108.10':
-    resolution: {integrity: sha512-HkZpBMJxoi8ueAC2Zyz3QjcOIB6I0S6F2fkF07tH4M0SigD84rr+5VrIcavhfXgP9ihm67RE8WOiP53EpgzM6w==}
+  '@tanstack/react-query@5.109.0':
+    resolution: {integrity: sha512-qjyRLMe2kAm2yfoKdj+epKcQ/OcFggVDvDAr1MHxrOnoRKTx9oHqdynnVXjuIG8NsP861td1QvwD4OTesUSdwg==}
     peerDependencies:
       '@types/react': ^18 || ^19
       react: ^18 || ^19
@@ -1569,7 +1569,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@hookform/resolvers@7.0.29(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.36(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
@@ -1840,32 +1840,32 @@ snapshots:
     dependencies:
       remove-accents: 0.5.0
 
-  '@tanstack/query-core@5.108.10': {}
+  '@tanstack/query-core@5.109.0': {}
 
-  '@tanstack/query-devtools@5.108.10':
+  '@tanstack/query-devtools@5.109.0':
     dependencies:
       '@kobalte/core': 0.13.15(solid-js@1.9.21)
       '@solid-primitives/keyed': 1.5.3(solid-js@1.9.21)
       '@solid-primitives/resize-observer': 2.2.2(solid-js@1.9.21)
       '@solid-primitives/storage': 1.3.11(solid-js@1.9.21)
       '@tanstack/match-sorter-utils': 9.2.6
-      '@tanstack/query-core': 5.108.10
+      '@tanstack/query-core': 5.109.0
       '@tanstack/solid-virtual': 3.14.4(solid-js@1.9.21)
       solid-js: 1.9.21
       solid-transition-group: 0.2.3(solid-js@1.9.21)
       superjson: 2.2.7
 
-  '@tanstack/react-query-devtools@5.108.10(@tanstack/react-query@5.108.10(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)':
+  '@tanstack/react-query-devtools@5.109.0(@tanstack/react-query@5.109.0(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@tanstack/query-devtools': 5.108.10
-      '@tanstack/react-query': 5.108.10(@types/react@19.3.4)(react@19.3.1)
+      '@tanstack/query-devtools': 5.109.0
+      '@tanstack/react-query': 5.109.0(@types/react@19.3.4)(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@tanstack/react-query@5.108.10(@types/react@19.3.4)(react@19.3.1)':
+  '@tanstack/react-query@5.109.0(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@tanstack/query-core': 5.108.10
+      '@tanstack/query-core': 5.109.0
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.4
